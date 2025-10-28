@@ -1,0 +1,8 @@
+# Directories
+.claude/
+memory/
+node_modules/
+
+# Environment and documentation
+.env
+CLAUDE.md
